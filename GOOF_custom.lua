@@ -43,10 +43,10 @@ local cfg = {
 }
 
 local Window = Rayfield:CreateWindow({
-    Name = "GOOF [HORREUR] — Custom",
+    Name = "Milka GOOF",
     Icon = 0,
-    LoadingTitle = "GOOF Custom",
-    LoadingSubtitle = "Radar + Lobby",
+    LoadingTitle = "Milka GOOF",
+    LoadingSubtitle = "FREE Version",
     ConfigurationSaving = { Enabled = false },
     Discord = { Enabled = false },
     KeySystem = false,
@@ -576,12 +576,12 @@ RunService.Heartbeat:Connect(function(dt)
         local escapes = ls and ls:FindFirstChild("Escapes") and ls.Escapes.Value or 0
         local tokens = lp:GetAttribute("Tokens") or 0
         local endings = tostring(lp:GetAttribute("Endings") or "")
-        statsBox:SetTitle("GOOF [HORREUR] — Live")
+        statsBox:SetTitle("Milka GOOF")
         statsBox:Set(string.format("Tokens: %s | Escapes: %s | Endings: %s\nPosition: %s\nHumain: HP %d | WS %.1f | JP %.1f\nEntites suivies: %d",
             tostring(tokens), tostring(escapes), endings == "" and "0/3" or endings,
             tostring(hrp.Position), hum.Health, hum.WalkSpeed, hum.JumpPower, entities))
     end
 end)
 
-print("[GOOF Custom] Radar + Lobby + Player charges. Scan des entites en cours...")
-Window:Notify({ Title = "GOOF Custom", Content = "Radar Gofan + Lobby pret.", Duration = 4 })
+print("[Milka GOOF ] Radar + Lobby + Player charges. Scan des entites en cours...")
+Window:Notify({ Title = "Milka GOOF", Content = "Radar Gofan + Lobby pret.", Duration = 4 })
